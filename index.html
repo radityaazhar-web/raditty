@@ -1,0 +1,508 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROFIL RADIT</title>
+
+    <!-- Font Awesome Icons -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #eaf6ff;
+            color: #173b59;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #003b73, #0096c7);
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            font-size: 35px;
+            margin-bottom: 8px;
+        }
+
+        nav {
+            background-color: #023e8a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #90e0ef;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0077b6;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #90e0ef;
+            padding-bottom: 8px;
+        }
+
+        .hero-img {
+            width: 250px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin: 15px auto;
+            display: block;
+        }
+
+        .hobi li {
+            margin: 12px 0;
+        }
+
+        .hobi a {
+            color: #0077b6;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .hobi a:hover {
+            color: #023e8a;
+            text-decoration: underline;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #90caf9;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #0077b6;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eaf6ff;
+        }
+
+        form div {
+            margin-bottom: 15px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #90caf9;
+            border-radius: 6px;
+            margin-top: 5px;
+        }
+
+        button {
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #023e8a;
+        }
+
+        footer {
+            background-color: #023e8a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+
+
+/* MEDIA SOSIAL */
+.social-media {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-media a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    min-width: 150px;
+}
+
+.social-media a i {
+    font-size: 23px;
+}
+
+/* WARNA MASING-MASING APLIKASI */
+.instagram {
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf);
+}
+
+.tiktok {
+    background: #111111;
+}
+
+.facebook {
+    background: #1877F2;
+}
+
+.whatsapp {
+    background: #25D366;
+}
+
+/* EFEK KETIKA KURSOR DIARAHKAN */
+.social-media a:hover {
+    transform: translateY(-5px);
+    opacity: 0.85;
+}
+
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>RADIT AREA</h1>
+        <p>Profil dan Portofolio Pribadi</p>
+        <p>Explore My Life, Passion, and Creativity</p>
+    </header>
+
+    <!-- NAVIGASI -->
+    <nav>
+        <a href="#profil">Profil</a>
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#hobi">Hobi</a>
+        <a href="#aktivitas">Aktivitas</a>
+        <a href="#sosial">Media Sosial</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- PROFIL -->
+        <div class="card" id="profil">
+            <h2>Tentang Saya</h2>
+
+            <img
+                class="hero-img"
+                src="WhatsApp Image 2026-12-10 at 01.06.47.jpeg"
+                alt="foto ikhtitam santri">
+
+            <p>
+                Halo! Selamat datang di website pribadi saya.
+                Perkenalkan Saya Radit, Saya berasal dari Sulawesi Barat tepatnya di Polewali Mandar.
+                Saya merupakan Alumni Angkatan 30 EL-IMTIYAZ GENERATION
+                di Pondok Pesantren Modern Al-ikhlash Lampoko dan 
+                sekarang saya melanjutkan study di Universitas 
+                Negri Alauddin Makassar. Saya adalah salah satu mahasiswa yang memiliki
+                ketertarikan dalam dunia teknologi, terutama dalam menguasai komputer dan jaringan internet.
+            </p>
+
+            <br>
+
+            <p><b>Nama:</b> Muhammad Raditya Azhar</p>
+            <p><b>NIM:</b> 60200126121</p>
+            <p><b>Kelas:</b> F</p>
+            <p><b>Program Studi:</b> Teknik Informatika</p>
+        </div>
+
+<!-- RIWAYAT PENDIDIKAN -->
+<div class="card" id="pendidikan">
+    <h2>Riwayat Pendidikan</h2>
+
+    <p>
+        Berikut adalah perjalanan pendidikan saya
+        dari sekolah dasar hingga perguruan tinggi.
+    </p>
+
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Jenjang Pendidikan</th>
+            <th>Nama Sekolah</th>
+            <th>Tahun</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Sekolah Dasar (SD)</td>
+            <td>SDN 051 Lampoko</td>
+            <td>2014 - 2020</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>SMP</td>
+            <td>SMPS PPM AL-IKHLASH </td>
+            <td>2020 - 2023</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>SMA/SMK</td>
+            <td>SMAS PPM AL-IKHLASH</td>
+            <td>2023 - 2026</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Perguruan Tinggi</td>
+            <td>UIN Alauddin Makassar</td>
+            <td>2026 - Sekarang</td>
+        </tr>
+    </table>
+</div>
+
+
+        <!-- HOBI -->
+        <div class="card" id="hobi">
+            <h2>Hobi dan Minat Saya</h2>
+
+            <p>
+                Adapun aktivitas dan hobi yang biasa saya lakukan
+                dan saya sukai dalam kehidupan sehari-hari adalah:
+            </p>
+
+            <ul class="hobi">
+                <li>
+                    <b>Bermain Basket</b> -
+                    Olahraga yang melatih kerja sama tim,
+                    konsentrasi, dan kedisiplinan.
+                    <a href="https://www.nba.com/" target="_blank">
+                        Lihat Dunia Basket
+                    </a>
+                </li>
+
+                <li>
+                    <b>Bermain Game (Mobile Legend)</b> -
+                    Bermain game untuk hiburan sekaligus
+                    melatih strategi dan kerja sama.
+                    <a href="https://www.mobilelegends.com/" target="_blank">
+                        Kunjungi Mobile Legends
+                    </a>
+                </li>
+
+                <li>
+                    <b>Membaca Buku</b> -
+                    Aktivitas untuk menambah wawasan,
+                    pengetahuan, dan kreativitas.
+                    <a href="https://www.goodreads.com/" target="_blank">
+                        Jelajahi Buku
+                    </a>
+                </li>
+
+                <li>
+                    <b>Live Ngoding</b> -
+                    Belajar pemrograman dan membuat
+                    berbagai proyek website.
+                    <a href="https://www.w3schools.com/" target="_blank">
+                        Belajar Coding
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- TABEL AKTIVITAS -->
+        <div class="card" id="aktivitas">
+            <h2>Daftar Aktivitas dan Minat</h2>
+
+            <table>
+                <tr>
+                    <th>No</th>
+                    <th>Aktivitas</th>
+                    <th>Kategori</th>
+                    <th>Manfaat</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Bermain Basket</td>
+                    <td>Olahraga</td>
+                    <td>Melatih fisik dan kerja sama</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Mobile Legend</td>
+                    <td>Hiburan</td>
+                    <td>Melatih strategi</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Membaca Buku</td>
+                    <td>Pendidikan</td>
+                    <td>Menambah pengetahuan</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Live Ngoding</td>
+                    <td>Teknologi</td>
+                    <td>Meningkatkan kemampuan coding</td>
+                </tr>
+            </table>
+        </div>
+
+
+<!-- MEDIA SOSIAL -->
+<div class="card" id="sosial">
+
+    <h2>Media Sosial Saya</h2>
+
+    <p>
+        Mau tau lebih lanjut tentang saya, Mari terhubung dengan saya melalui
+        berbagai platform media sosial berikut.
+    </p>
+
+    <div class="social-media">
+
+        <!-- INSTAGRAM -->
+        <a href="https://www.instagram.com/@rdittyaz_/"
+           target="_blank" class="instagram">
+            <i class="fa-brands fa-instagram"></i>
+            Instagram
+        </a>
+
+        <!-- TIKTOK -->
+        <a href="https://www.tiktok.com/@raditty16"
+           target="_blank" class="tiktok">
+            <i class="fa-brands fa-tiktok"></i>
+            TikTok
+        </a>
+
+        <!-- FACEBOOK -->
+        <a href="https://www.facebook.com/Raditya Adit"
+           target="_blank" class="facebook">
+            <i class="fa-brands fa-facebook"></i>
+            Facebook
+        </a>
+
+        <!-- WHATSAPP -->
+        <a href="https://wa.me/6282393656813"
+           target="_blank" class="whatsapp">
+            <i class="fa-brands fa-whatsapp"></i>
+            WhatsApp
+        </a>
+
+    </div>
+
+</div>
+
+
+        <!-- FORMULIR -->
+        <div class="card" id="kontak">
+            <h2>Formulir Kontak</h2>
+
+            <p>
+                Silakan isi formulir berikut untuk
+                mengirimkan pesan kepada saya.
+            </p>
+
+            <form action="#" method="post">
+
+                <div>
+                    <label for="nama">Nama Lengkap:</label>
+                    <input
+                        type="text"
+                        id="nama"
+                        name="nama"
+                        placeholder="Masukkan nama Anda"
+                        required>
+                </div>
+
+                <div>
+                    <label for="nim">NIM:</label>
+                    <input
+                        type="text"
+                        id="nim"
+                        name="nim"
+                        placeholder="Masukkan NIM Anda"
+                        required>
+                </div>
+
+                <div>
+                    <label for="kelas">Kelas:</label>
+                    <input
+                        type="text"
+                        id="kelas"
+                        name="kelas"
+                        placeholder="Masukkan kelas Anda"
+                        required>
+                </div>
+
+                <div>
+                    <label for="pesan">Pesan:</label>
+                    <textarea
+                        id="pesan"
+                        name="pesan"
+                        rows="5"
+                        placeholder="Tuliskan pesan Anda..."
+                        required></textarea>
+                </div>
+
+                <button type="submit">Kirim Pesan</button>
+
+            </form>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; Raditya Portofolio</p>
+        <p>Created by Muhammad Raditya Azhar</p>
+        <p>Keep Learning, Keep Growing!</p>
+    </footer>
+
+</body>
+</html>
